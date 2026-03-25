@@ -1,0 +1,44 @@
+{
+  "name": "langchain-multi-tool-agent",
+  "version": "1.0.0",
+  "description": "Multi-tool AI agent using LangChain.js with calculator, web search, and RAG capabilities",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "web": "tsx src/server.ts",
+    "ingest": "tsx src/scripts/ingest-documents.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": [
+    "langchain",
+    "ai",
+    "agent",
+    "rag",
+    "chatbot",
+    "react-pattern"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/community": "^0.3.19",
+    "@langchain/core": "^0.3.24",
+    "@langchain/openai": "^0.3.16",
+    "@qdrant/js-client-rest": "^1.12.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "langchain": "^0.3.7",
+    "mathjs": "^14.0.1",
+    "uuid": "^11.0.5",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
