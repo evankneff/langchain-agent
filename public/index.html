@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Tool AI Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 Multi-Tool AI Agent</h1>
+            <p class="subtitle">Powered by LangChain.js with Calculator, Web Search, and RAG</p>
+        </header>
+
+        <div class="tools-info">
+            <div class="tool">
+                <span class="tool-icon">🧮</span>
+                <span class="tool-name">Calculator</span>
+            </div>
+            <div class="tool">
+                <span class="tool-icon">🔍</span>
+                <span class="tool-name">Web Search</span>
+            </div>
+            <div class="tool">
+                <span class="tool-icon">📚</span>
+                <span class="tool-name">Document Search</span>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <div id="messages" class="messages"></div>
+
+            <div class="input-container">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Ask me anything... Try: 'What is 25 * 47?', 'Search for AI news', or 'What do the documents say about grace?'"
+                    autocomplete="off"
+                >
+                <button id="sendButton">Send</button>
+                <button id="clearButton" class="secondary">Clear History</button>
+            </div>
+        </div>
+
+        <div class="suggestions">
+            <p class="suggestions-title">Try asking:</p>
+            <div class="suggestion-chips">
+                <button class="chip" data-message="What is the square root of 144?">🧮 Calculate sqrt(144)</button>
+                <button class="chip" data-message="What's the latest news about artificial intelligence?">🔍 AI News</button>
+                <button class="chip" data-message="What do the documents say about grace and works?">📚 Search Documents</button>
+                <button class="chip" data-message="Calculate (25 * 4) + (16 / 2)">🧮 Complex Math</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
