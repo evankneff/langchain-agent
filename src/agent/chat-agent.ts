@@ -26,6 +26,8 @@ export class ChatAgent {
     // Initialize conversation memory
     this.memory = new BufferMemory({
       memoryKey: 'chat_history',
+      inputKey: 'input',
+      outputKey: 'output',
       returnMessages: true,
     });
   }
